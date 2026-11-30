@@ -1,0 +1,9 @@
+{
+  "name": "Projeto 90 - Minha Evolução",
+  "short_name": "Projeto 90",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1411",
+  "theme_color": "#101815",
+  "lang": "pt-BR"
+}
